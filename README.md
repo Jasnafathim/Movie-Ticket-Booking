@@ -16,6 +16,7 @@ The admin manages movie information.
 No separate admin user interface is required.
 
 2. User
+   
 The user books movie tickets through a frontend application.
 - Views all available movies.
 - Selects a particular movie.
@@ -30,42 +31,55 @@ No user login or registration is required.
 ## Tools and Technologies required
 
 - **Node.js**
+  
 Runs JavaScript on the server. It is used to develop backend application.
 
 - **Express.js**
+  
 Used to create backend APIs and handle HTTP requests such as GET and POST.
 
 - **MongoDB**
+  
 Database used to store movie details, showtimes, and customer bookings.
 
 - **Mongoose**
+  
 Helps Node.js communicate with MongoDB. Used to create movie and booking data models and validate information.
 
 - **Postman**
+  
 Used to test backend APIs, add movies, retrieve movie details, and create bookings.
 
 - **Visual Studio Code**
+  
 Code editor used to create and manage your backend project files.
 
 ## Workflow
 
 1. **Admin adds movies**
+   
 The admin adds movie details such as title, description, duration, theater name, and available showtimes to the database.
 
 2. **User views movies**
+   
 The frontend requests the list of movies from the backend. The backend retrieves movie details from MongoDB and sends them to the frontend.
 
 3. **User selects a movie**
+   
 The user chooses a movie and views its details, including available show dates and times.
 
 4. **User selects a showtime**
+   
 The user selects one of the available showtimes for that particular movie.
 
 5. **User enters booking details**
+    
 The user provides their name, email address, movie selection, showtime, and number of tickets.
 
 6. **Backend validates the booking**
+    
 The backend checks whether:
+
 - The name and email are provided.
 - The email format is valid.
 - The movie exists.
@@ -73,15 +87,18 @@ The backend checks whether:
 - The ticket count is at least one.
 
 7. **Booking is created**
+   
 If all details are valid, the backend saves the booking information in MongoDB.
 
 8. **Confirmation code is generated**
+    
 The backend automatically generates a unique confirmation code for the booking and returns it to the user.
 
 ## Main database collections
 
 The application uses two main data models.
 1. **Movie Collection**
+   
 Stores movie information:
 - Movie title
 - Description
@@ -90,6 +107,7 @@ Stores movie information:
 - Theater name
 
 2. **Booking Collection**
+   
 Stores customer booking information:
 - Customer name
 - Email address
