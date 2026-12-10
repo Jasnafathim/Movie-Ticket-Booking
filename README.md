@@ -6,6 +6,7 @@ This project is about building a backend system for a Movie Ticket Booking Appli
 
 ## There are two main roles in this application:
 1. Admin
+   
 The admin manages movie information.
 - Adds new movies.
 - Provides movie descriptions and duration.
