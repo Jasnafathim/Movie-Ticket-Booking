@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket Booking</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="container">
+    <h2>Movie Booking</h2>
+
+    <!-- movie list     -->
+    <div id="movie-list">
+        <div id="new-movies"></div>
+    </div>
+
+    <!-- booking Page -->
+    <div id="booking-page">
+        <button class="back-btn" onclick="goBack()">← Back to Movies</button>
+        <div class="booking-layout">
+
+            <!-- left -->
+            <div class="movie-details">
+                <img id="selected-image" src="">
+                <h3 id="selected-name"></h3>
+                <p id="selected-description"></p>
+                <p><b>Duration:</b><span id="selected-duration"></span></p>
+            </div>
+
+            <!-- right -->
+            <div class="booking-form">
+                <h3 style="text-align: center;">Book Your Tickets</h3>
+
+                <label>Select Date</label>
+                <input type="date" id="booking-date">
+
+                <label>Select Show Time</label>
+                <select id="show-time">
+                    <option value="">Choose Show Time</option>
+                </select>
+
+                <label>Select Theatre</label>
+                <select id="theatre">
+                    <option value="">Choose Theatre</option>
+                </select>
+
+                <!-- seat -->
+                <label>Select Seats</label>
+
+                <div class="seat-container">
+                    <div class="screen"></div>
+                    <p class="screen-text">SCREEN</p>
+
+                    <div id="seating-arrangement"></div>
+
+                    <div class="seat-info">
+                        <span>
+                            <span class="seat-box available"></span>
+                            Available
+                        </span>
+
+                        <span>
+                            <span class="seat-box selected-box"></span>
+                            Selected
+                        </span>
+
+                        <span>
+                            <span class="seat-box booked-box"></span>
+                            Booked
+                        </span>
+                    </div>
+                    <p id="selected-seats">Selected Seats: None</p>
+                </div>
+
+                <button class="book-btn" onclick="bookNow()">Book Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- booking popup -->
+<div id="customer-popup" class="popup">
+    <div class="popup-content">
+        <div class="popup-header">
+            <h2>Complete Your Booking</h2>
+            <button type="button" onclick="closePopup()">x</button>
+        </div>
+
+        <form id="customer-form">
+            <div class="form-row">
+                <label>Username:</label>
+                <input type="text" id="username" placeholder="Enter your username" required>
+            </div>
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="details-row">
+                <label>Selected Seat:</label>
+                <span id="popup-seats"></span>
+            </div>
+
+            <div class="details-row">
+                <label>Total Seat:</label>
+                <span id="total-seats"></span>
+            </div>
+
+            <div class="details-row amount-row">
+                <label>Total Amount:</label>
+                <div>
+                    <span id="total-amount">₹0</span>
+                    <p>(150 per seat)</p>
+                </div>
+            </div>
+
+            <div class="popup-buttons">
+                <button type="submit" class="confirm-btn">Confirm Booking</button>
+                <button type="button" class="cancel-btn"onclick="closePopup()">Cancel</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<!-- confirmation popup -->
+<div id="confirmation-popup" class="confirmation-popup">
+    <div class="confirmation-content">
+        <h2>Successful!</h2>
+        <p id="confirmation-message">confirmation code</p>
+        <button onclick="closeConfirmation()">OK</button>
+    </div>
+</div>
+
+</body>
+    <script src="script.js"></script>
+    <!-- <script src="server.js"></script> -->
+</html>
