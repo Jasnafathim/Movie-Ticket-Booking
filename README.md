@@ -42,12 +42,15 @@ No user login or registration is required.
 ### Seat booking
 ![Seat](seat.png)
 
+### Confirm booking
+![confirm](confirm.png)
+
 ### Success
-![Success](success.png)
+![Success](sucess.png)
 
 ## Check this out
 
-**[Demo link]([https://jasnafathim.github.io/Digital-Clock/](https://jasnafathim.github.io/Movie-Ticket-Booking/))** 
+**[Demo link]([(https://jasnafathim.github.io/Movie-Ticket-Booking/]))** 
 
 ## Tools and Technologies required
 
