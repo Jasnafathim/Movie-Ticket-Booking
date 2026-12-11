@@ -48,11 +48,6 @@ No user login or registration is required.
 ### Success
 ![Success](sucess.png)
 
-## Check this out
-
-**[Demo link](https://jasnafathim.github.io/Movie-Ticket-Booking/)** 
- 
-
 ## Tools and Technologies required
 
 - **Node.js**
