@@ -28,6 +28,27 @@ The user books movie tickets through a frontend application.
 - Receives a unique booking confirmation code.
 No user login or registration is required.
 
+## Screenshots  
+
+### Postman- Add movie details
+![Add movie](postman1.png)
+
+### Postman- Sucess msg after adding
+![Success](postman2.png)
+
+### Home
+![Home](home.png)
+
+### Seat booking
+![Seat](seat.png)
+
+### Success
+![Success](success.png)
+
+## Check this out
+
+**[Demo link]([https://jasnafathim.github.io/Digital-Clock/](https://jasnafathim.github.io/Movie-Ticket-Booking/))** 
+
 ## Tools and Technologies required
 
 - **Node.js**
